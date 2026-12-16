@@ -5,4 +5,4 @@ const loginSchema = z.object({
     password: z.string().min(8)
 });
 
-export default loginSchema 
+export default loginSchema  
